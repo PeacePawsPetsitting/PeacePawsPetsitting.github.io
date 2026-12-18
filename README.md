@@ -1,3 +1,3 @@
 # PeacePawsPetsitting.github.io
 
-Forwards to [PeacePawsPetsitting.weebly.com](https://PeacePawsPetsitting.weebly.com)
+Forwards to [https://www.facebook.com/peacepawspetsitting/reviews](https://www.facebook.com/peacepawspetsitting/reviews)
